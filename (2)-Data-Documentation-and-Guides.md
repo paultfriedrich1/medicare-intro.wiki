@@ -32,16 +32,82 @@ In addition to these frequently used files, there are also others datasets that 
 
 ## Denominator files
 
+The denominator files contain information about beneficiary demographics and addresses for the universe of Medicare beneficiaries. Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized in Section 3.1.
+
+[ResDAC Reference for MBSF File.](https://www.resdac.org/cms-data/files/mbsf-base)
+
+[ResDAC Reference for Denominator.](https://www.resdac.org/cms-data/files/denominator-rif/data-documentation)
+
 ## Claims files (inpatient, outpatient, and carrier)
+
+Claims from Medicare Parts A and B are primarily found in three files:
+
+• Inpatient files: inpatient claims from hospitals. Note that this does not include claims from skilled nursing facilities, which are found in the MedPAR or SNF files. [ResDAC link](https://www.resdac.org/cms-data/files/ip-ffs/data-documentation)
+
+• Outpatient files: outpatient claims from hospitals, as well as other institutional facilities such as rural health clinics. [ResDAC link](https://www.resdac.org/cms-data/files/op-ffs/data-documentation)
+
+• Carrier files: claims submitted by non-institutional providers, such as physicians, ambulance providers and nurse practitioners. [ResDAC link](https://www.resdac.org/videos/using-carrier-file)
 
 ## MedPAR data
 
+[ResDAC link](https://www.resdac.org/cms-data/files/medpar)
+
+MedPAR contains information about inpatient hospital and skilled nursing facility stays that were covered by Medicare. This consolidates information for a single stay from individual inpatient and skilled nursing facility claims.
+
+The following files are included in the MedPAR data:
+
+• Med[year].dta - the main MedPAR file with core variables
+
+• Dgnscd[year].dta - ICD codes for diagnosis
+
+• Dgns_vrsn_cd[year].dta - version of ICD codes for diagnosis
+
+• Prcdr[year].dta - ICD codes for procedures
+
+**MedPAR vs. Inpatient and SNF:**
+
+The primary difference between the MedPAR data and the IP/SNF data files is that MedPAR includes a single record for each hospital or SNF stay. For most of our analyses, this is easier to work with than the disaggregated charges.
+
 ## Chronic Conditions files
+
+The Chronic Conditions files report for each beneficiary information about twenty-seven different chronic conditions. (Examples of these chronic conditions include Alzheimer's Disease, Depression, Lung Cancer, and Glaucoma.) For each year, the data contain three flags for each chronic condition:
+
+• First occurrence date
+
+• Mid year indicator
+
+• End of year indicator
+
+The algorithms used to assign the flags are available from the Chronic Conditions Warehouse [website](https://www2.ccwdata.org/web/guest/condition-categories).
+
+These algorithms search data from Medicare Fee-For-Service (FFS) claims, sometimes with a look-back period of several years. Therefore, the flags are only reliable for those patients with Medicare Parts A & B because these are the only patients for whom we see all claims.
+
+Because chronic condition flags are assigned by an algorithm that uses each beneficiary's claims data, the conditions we observe in the data are subject to biases in medical coding and care practices across areas. A 2010 [paper](https://www.nejm.org/doi/full/10.1056/NEJMsa0910881) by Song et al. titled Regional Variations in Diagnostic Practices shows that patients who move from low-intensity care and coding regions to high-intensity regions see a bigger increase in their HCC risk scores relative to patients moving to another low-intensity region. Similarly, a 2018 [paper](https://www.nber.org/papers/w21222) titled Upcoding: Evidence from Medicare on Squishy Risk Adjustment shows that providers who receive “risk-adjusted” payments will “generate 6% to 16% higher diagnosis-based risk scores than they would under fee-for-service Medicare, where diagnoses do not affect most provider payments.” These two papers show that it is important to remember that many of the derived health status variables, including the chronic conditions, are subject to a provider's or area's biases in coding and care provided.
 
 ## Medicare Part D data
 
-## Risk Scores
+[ResDAC link](https://www.resdac.org/cms-data/files/pde) 
 
-## Post-Acute Care data
+The Medicare Part D Event Files include information on the prescription drug claims for Part D beneficiaries for years 2006-2015. We currently have Part D event files for the 20% sample. Each line includes the following information (in addition to more detailed information from the Medicare link):
+
+* Beneficiary ID
+
+* National Drug Code (NDC) to identify the drug
+
+    * /svn/raw/FDA NDC/ includes more detailed information about these drug codes that can be linked to the Part D data. 
+
+* Drug name and quantity 
+
+* Prescriber ID 
+
+    * The Prescriber ID varies depending on what was submitted to CMS and may be any of the following: a National Provider Identifier (NPI), a unique physician identification number (UPIN), a DEA identification number, or a state license number. In early years, the Prescriber ID is most frequently a DEA identification number, but by 2009, it is most frequently an NPI. NPIs are required by 2013.
+
+    * Note that there is no location information for Prescriber IDs, but in OPC, we infer prescriber locations based on the addresses of beneficiaries associated with each prescriber (see OPC-95 for more information).
+
+* Service date and days supply 
+
+In addition, the Part D Denominator files include all individuals enrolled in Medicare (regardless of Part D coverage); compared to the centralized denominator files, they also include indicators for the type of Part D plan that the individual is enrolled in.
 
 ## MDS data
+
+**Connie is writing up something for this section.**
