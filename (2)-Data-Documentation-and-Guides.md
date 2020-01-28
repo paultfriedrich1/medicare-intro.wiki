@@ -32,7 +32,9 @@ In addition to these frequently used files, there are also others datasets that 
 
 ## Denominator files
 
-The denominator files contain information about beneficiary demographics and addresses for the universe of Medicare beneficiaries. Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized in Section 3.1.
+The denominator files contain information about beneficiary demographics and addresses for the universe of Medicare beneficiaries. Demographic information includes each beneficiary's age, race, sex, HMO status, and Medicaid status. A beneficiary's address is his or her address on file for Social Security payments.
+
+Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized in Section 3.1.
 
 [ResDAC Reference for MBSF File.](https://www.resdac.org/cms-data/files/mbsf-base)
 
