@@ -1,12 +1,12 @@
-# MBSF vs. Denominator files
+## MBSF vs. Denominator files
 
-# Physician Codes
+## Physician Codes
 
-# Different versions of the carrier files
+## Different versions of the carrier files
 
-# Different versions of the Provider of Service files
+## Different versions of the Provider of Service files
 
-# Where can we see Medicare Advantage patients?
+## Where can we see Medicare Advantage patients?
 
 Within the denominator files, the “HMO indicator” variables show the months during which an individual is enrolled in a Medicare Advantage (MA) plan, rather than traditional Medicare. See the documents referenced in Section 1 for more institutional details about MA plans.
 
@@ -24,7 +24,7 @@ See this [page](https://www.resdac.org/articles/identifying-medicare-managed-car
 
 As a result of these differences, most of our analyses typically exclude individuals during years that they are enrolled in Medicare Advantage. However, there are several exceptions when we do not need to look directly at claims from Parts A and B (such as OPC, which uses Part D claims, and DIE, which uses mortality information from the denominator file). 
 
-# Medicare Coding
+## Medicare Coding
 
 • ICD-9-CM: short for International Classification of Diseases, Ninth Revision, Clinical Modification, are the standard codes used among physicians and practitioners to record diagnoses and medical procedures in the US. The list of ICD does are maintained and updated yearly by the CMS. These are alphanumeric codes and are highly specific. For example, in version 32 of ICD-9-CM, 4701 is the procedure code for “laparoscopic appendectomy”, 8301 is the diagnosis code for “Open dislocation of jaw”, V1501 is “Allergy to peanuts”, and E8832 “Accidental fall into storm drain or manhole”. A newer version of the ICD codes (ICD-10) replaced the ICD-9 codes in October 1, 2015. 
 
