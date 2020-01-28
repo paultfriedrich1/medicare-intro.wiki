@@ -20,7 +20,7 @@ We often refer to Parts A & B as Traditional Medicare (TM) or Original Medicare.
 
 The most common types of MA plans are Health Maintenance Organization (HMO) plans and Preferred Provider Organiation (PPO) plans.
 
-Unlike with Traditional Medicare, in CMS data we do not observe medical claims for people on Medicare Advantage (but we do in HCCI data), although we do have their demographic and enrollment information, their mortality outcomes, their chronic condition measures, and their prescription drug spending.
+Unlike with Traditional Medicare, in CMS data we do not observe medical claims for people on Medicare Advantage, although we do have their demographic and enrollment information, their mortality outcomes, and their prescription drug spending.
 
 4. Part D Drug Coverage, which started in 2006, pays for generic and brand name drugs and is an optional part that can be added to Parts A & B. It is delivered through private plans that contract with Medicare.
 
