@@ -1,7 +1,3 @@
-# Introduction to Medicare
-
-This section is based on a 2014 report from the Centers for Medicare & Medicaid Services, [_Introduction to Medicare_](https://www.cms.gov/Medicare/Coordination-of-Benefits-and-Recovery/Coordination-of-Benefits-and-Recovery-Overview/Medicare-Secondary-Payer/Downloads/Introduction-to-Medicare.pdf).
-
 ## Medicare Eligibility
 
 Who are eligible for Medicare:
@@ -27,6 +23,8 @@ The most common types of MA plans are Health Maintenance Organization (HMO) plan
 Unlike with Traditional Medicare, in CMS data we do not observe medical claims for people on Medicare Advantage (but we do in HCCI data), although we do have their demographic and enrollment information, their mortality outcomes, their chronic condition measures, and their prescription drug spending.
 
 4. Part D Drug Coverage, which started in 2006, pays for generic and brand name drugs and is an optional part that can be added to Parts A & B. It is delivered through private plans that contract with Medicare.
+
+For more details on eligibility and coverage, see this 2014 report from the Centers for Medicare & Medicaid Services, [_Introduction to Medicare_](https://www.cms.gov/Medicare/Coordination-of-Benefits-and-Recovery/Coordination-of-Benefits-and-Recovery-Overview/Medicare-Secondary-Payer/Downloads/Introduction-to-Medicare.pdf).
 
 ## Who pays for Medicare?
 
