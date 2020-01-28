@@ -1,1 +1,1 @@
-Welcome to an Introduction to Medicare Wiki. Choose the appropriate section from the list to the right to begin.
+Welcome to the Introduction to Medicare Wiki. You can start navigating the Wiki by choosing the appropriate section from the list to the right.
