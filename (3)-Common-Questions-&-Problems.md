@@ -101,7 +101,7 @@ As a result of these differences, most of our analyses typically exclude individ
 
 In the claims data, procedure and diagnosis codes are ICD-9 or ICD-10 codes. When many codes are listed, the order of the codes indicates their importance; for example, ICD_DGNS_CD1 indicates the primary diagnosis. The icd9 program in Stata is often helpful when working with ICD-9 codes, and can convert between codes numbers and descriptions. Due to the large number of codes - over 14,000 diagnosis codes and 3,900 procedure codes - it is sometimes helpful to classify codes into discrete groups based on broader categories. One possibility is to use the [Clinical Classifications Software (CCS) categories](https://www.hcup-us.ahrq.gov/toolssoftware/ccs/ccs.jsp) to collapse these into a smaller number of groups. A crosswalk between CCS-ICD codes can be found in “/raw/ICD CCS Crosswalk.”
 
-##Geography Crosswalks##
+## Geography Crosswalks
 
 One common unit of analysis with the Medicare data is Hospital Referral Regions (HRRs). HRRs are defined by the [Dartmouth Atlas research group](https://atlasdata.dartmouth.edu/) using the following definition: "Hospital referral regions (HRRs) represent regional health care markets for tertiary medical care. Each HRR contains at least one hospital that performs major cardiovascular procedures and neurosurgery." There are 306 HRRs, and crosswalks from ZIP codes to HRRs (or HSAs, which are a finer grouping of healthcare markets) are available on the repository.
 
