@@ -74,11 +74,11 @@ The primary difference between the MedPAR data and the IP/SNF data files is that
 
 The Chronic Conditions files report for each beneficiary information about twenty-seven different chronic conditions. (Examples of these chronic conditions include Alzheimer's Disease, Depression, Lung Cancer, and Glaucoma.) For each year, the data contain three flags for each chronic condition:
 
-• First occurrence date
+* First occurrence date
 
-• Mid year indicator
+* Mid year indicator
 
-• End of year indicator
+* End of year indicator
 
 The algorithms used to assign the flags are available from the Chronic Conditions Warehouse [website](https://www2.ccwdata.org/web/guest/condition-categories).
 
