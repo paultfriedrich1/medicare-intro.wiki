@@ -34,7 +34,7 @@ In addition to these frequently used files, there are also others datasets that 
 
 The denominator files contain information about beneficiary demographics and addresses for the universe of Medicare beneficiaries. Demographic information includes each beneficiary's age, race, sex, HMO status, and Medicaid status. A beneficiary's address is his or her address on file for Social Security payments.
 
-Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized in Section 3.1.
+Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#mbsf-vs-denominator-files).
 
 [ResDAC Reference for MBSF File.](https://www.resdac.org/cms-data/files/mbsf-base)
 
@@ -49,6 +49,8 @@ Claims from Medicare Parts A and B are primarily found in three files:
 • Outpatient files: outpatient claims from hospitals, as well as other institutional facilities such as rural health clinics. [ResDAC link](https://www.resdac.org/cms-data/files/op-ffs/data-documentation)
 
 • Carrier files: claims submitted by non-institutional providers, such as physicians, ambulance providers and nurse practitioners. [ResDAC link](https://www.resdac.org/videos/using-carrier-file)
+
+There is a known, minor caveat to working with the 1998 and 1999 carrier files, described in more detail [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#different-versions-of-the-carrier-files).
 
 ## MedPAR data
 
