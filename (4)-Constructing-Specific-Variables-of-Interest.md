@@ -6,15 +6,15 @@ CMS then calibrates their risk adjustment model by regressing linearly all of th
 
 The Medicare Advantage risk adjust model maps 15,000 ICD9 codes into 178 disease groups and uses the most predictive 70 disease groups to predict costs in the next year.
 
-##ED visits (inpatient and outpatient)##
+## ED visits (inpatient and outpatient)
 
 We identify ED visits based on their revenue center codes. ResDAC identifies revenue center codes 0400-0459 and 0981 as indicating ER services. We define ED visits as the sum of outpatient ED visits and inpatient ED visits. We allow a maximum of one outpatient ED visit per patient-day and a maximum of one inpatient ED visit per patient-admission date. We identify an outpatient ED visit by an outpatient claim line with the relevant revenue code and identify an inpatient ED visit by a (non-SNF) inpatient claim line with the relevant revenue code.
 
-##Hospital Admission##
+## Hospital Admission
 
 A hospital admission is a set of inpatient claims with the same admission and discharge date. We measure the days of a given admission as the difference between discharge date and admission date, plus 1.
 
-##Defining movers and true movers##
+## Defining movers and true movers
 
 In some projects, we use Medicare beneficiaries who change locations while we observe them as a source of identification. In [Sources of Geographic Variation in Health Care: Evidence from Patient Migration](https://economics.mit.edu/files/11526), for example, we study patients who move across HRRs. This paper provides the following definitions:
 
@@ -22,6 +22,6 @@ In some projects, we use Medicare beneficiaries who change locations while we ob
 
 When we study movers, it is important that these beneficiaries are, in fact, changing locations rather than, for example, a change of their address on file. For this reason, we usually exclude apparent movers "whose share of claims in their destination HRR, among claims in either their origin or destination HRR is not higher by at least 0.75 in the postmove years relative to the premove years."
 
-##Physician visits (PCPs vs. Specialists)##
+## Physician visits (PCPs vs. Specialists)
 
 Physician visits are measured based on claims in the carrier file. We usually define physician visits as the sum of primary care visits and specialty care visits, and allow a maximum of one primary care visit per patient-day, and one specialist visit per patient-day. Our definition of primary care physicians and specialists follows the Dartmouth Atlas. Specifically, we crosswalk the primary care and specialist definitions in the Dartmouth Atlas to the list of specialty codes in the CMS data.
