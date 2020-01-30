@@ -3,7 +3,7 @@
 Who are eligible for Medicare:
 
 * People 65 and older.
-* People under 65 with certain disabilities.
+* Disable people under 65 who are covered by the public disability insurance program SSDI.
 * People with End-Stage Renal Disease (ERSD)
 
 According to a [report](http://kff.org/report-section/a-primer-on-medicare-what-is-the-role-of-medicare-for-dual-eligible-beneficiaries/) by the Kaiser Family Foundation, in 2010, about 50 million elderly and disabled beneficiaries were covered under Medicare and 66 million low-income beneficiaries were covered under Medicaid. Among these beneficiaries, 10 million were covered under both programs. These dual-eligible beneficiaries tend to be poorer and have worse medical conditions.
@@ -16,7 +16,7 @@ According to a [report](http://kff.org/report-section/a-primer-on-medicare-what-
 
 We often refer to Parts A & B as Traditional Medicare (TM) or Original Medicare.
 
-3. Part C Medicare Advantage (MA) Plans are CMS-approved Medicare plans offered by private companies. It is not a separate benefit. People can choose to get Medicare coverage through a MA plan instead of through Original Medicare. Medicare Advantage plans receive payments from Medicare to provide all Medicare-covered benefits, including hospital and physician services, and in most cases, prescription drug benefits. Sometimes they also offer extra coverage, such as vision, hearing, dental, and/or health and wellness programs. Each plan can charge different out-of-pocket costs and have different rules for how a person gets services (like whether a referral is needed to see a specialist or if the person has to go to only doctors, facilities, or suppliers that belong to the plan). Usually, the Medicare Advantage member pays an extra monthly premium to the Medicare Advantage plan, in addition to the regular Part B premium. Medicare eligible individuals may join a Medicare Advantage plan if the individual has Medicare Parts A and B; lives in the service area of the particular plan; and have not been medically determined to have ESRD prior to enrollment.
+3. Part C Medicare Advantage (MA) Plans are CMS-approved Medicare insurance plans offered by private insurers. Medicare enrollees can choose to get Medicare coverage through a MA plan instead of through Original Medicare. Medicare Advantage plans receive payments from Medicare to provide all Medicare-covered benefits, including hospital and physician services, and in most cases, prescription drug benefits. Sometimes they also offer extra coverage, such as vision, hearing, dental, and/or health and wellness programs. Each plan can charge different out-of-pocket costs and have different rules for how a person gets services (like whether a referral is needed to see a specialist or if the person has to go to only doctors, facilities, or suppliers that belong to the plan). The Medicare Advantage member may pay an extra monthly premium to the Medicare Advantage plan, in addition to the regular Part B premium. Medicare eligible individuals may join a Medicare Advantage plan if the individual  lives in the service area of the particular plan; and have not been medically determined to have ESRD prior to enrollment.
 
 The most common types of MA plans are Health Maintenance Organization (HMO) plans and Preferred Provider Organiation (PPO) plans.
 
