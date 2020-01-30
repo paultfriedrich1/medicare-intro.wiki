@@ -42,7 +42,7 @@ The following resources provide more details on who pays for Medicare:
 
 As of 2015, traditional Medicare pays most providers using a fee-for-service payment structure: most payment systems are determined by a base rate for a specific type of service, plus any adjustments based on the patient's severity, the facility's geographic location, and other factors.
 
-* Inpatient hospitals (acute care) are paid per discharge using the Inpatient Prospective Payment System (IPPS). The base rate is determined by the DRG, then adjusted for patient severity and other factors.
+* Inpatient hospitals (acute care) are paid per discharge using the Inpatient Prospective Payment System (IPPS). The base rate is determined by the Diagnosis Related Group (DRG), then adjusted for patient severity and other factors.
 
 * Physicians and other practitioners are paid based on a fee-schedule. The payment rates are determined by the Resource-based relative value scale (RBRVS). 
 
