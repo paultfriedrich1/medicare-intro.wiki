@@ -1,1 +1,1 @@
-Welcome to the Introduction to Medicare Wiki. You can start navigating the Wiki by choosing the appropriate section from the list to the right.
+Welcome to the Medicare Wiki. Its purpose is to provide an introduction and overview to the CMS Medicare data for new users, as well as a resource for existing users. You can start navigating the Wiki by choosing the appropriate section from the list to the right.
