@@ -74,6 +74,8 @@ The following files are included in the MedPAR data:
 
 The primary difference between the MedPAR data and the IP/SNF data files is that MedPAR includes a single record for each hospital or SNF stay. For most of our analyses, this is easier to work with than the disaggregated charges.
 
+Because Medicare only pays for the first 100 days of a SNF stay, MedPAR spending and discharge measures are only reliable up to 100 days for each patient. See [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#do-we-still-accurately-observe-spending-after-100-days-in-the-medpar-data) for more information.
+
 ## Chronic Conditions files
 
 The Chronic Conditions files report for each beneficiary information about twenty-seven different chronic conditions. (Examples of these chronic conditions include Alzheimer's Disease, Depression, Lung Cancer, and Glaucoma.) For each year, the data contain three flags for each chronic condition:
