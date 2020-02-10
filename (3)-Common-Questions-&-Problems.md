@@ -107,6 +107,11 @@ One common unit of analysis with the Medicare data is Hospital Referral Regions 
 
 Another common unit of analysis with the Medicare data is Commuting Zones, each of which is made up of aggregated, contiguous counties. Each Commuting Zone is created to represent a distinct labor market area. There are crosswalks that map counties to commuting zones (709 CZs, as of 2000) on the repository as well.
 
+It is important to keep in mind that definitions of ZIP codes, counties, and Commuting Zones may change over time. For example, in 1990 there were 741 CZs, but as of 2000 there are only 709.
+
+Another example is the case of mapping ZIP codes to HRRs. If you're using data from 1998-2016, and use a crosswalk from, say, 2000 to map ZIP codes to HRRs, you may find observations from after 2000 that do not map to HRRs. Usually, this will be because these ZIP codes did not exist in 2000. In this case, you will need to build a crosswalk that adds and incorporates these new ZIP codes. There are examples of how to do this on the repository.
+
+
 ## Do we still accurately observe spending and discharges after 100 days in the MedPAR data?
 
 MedPAR does not seem to have good spending measures after 100 days. The non-Medicare payment variable ([primary payer amount](https://www.resdac.org/cms-data/variables/medpar-beneficiary-primary-payer-amount)) includes only "amount of payment (rounded to whole dollars) made on behalf of the beneficiary by a primary payer other than Medicare, which has been applied to the covered Medicare charges for the stay." Given that Medicare does not cover anything after 100 days, one would expect that this variable would not be very meaningful either after 100 days.
