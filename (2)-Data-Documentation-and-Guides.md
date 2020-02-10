@@ -1,6 +1,6 @@
 ## Overall File Structure
 
-We use Medicare data from as early as 1998 to as recently as 2016, though specific files often span only a subset of this timeframe.
+We use Medicare data from as early as 1998 to as recently as 2016, though specific files often span only a subset of this time period.
 
 All of the Medicare claims data we use are stored on the NBER servers and accessed under DUA #22559. Although the data are first provided to NBER in a “raw” version, staff at the NBER clean and “harmonize” the variables so that the same variables have the same name across all years. The harmonized data are stored in /disk/aging/medicare/data/. (Note that older versions of our code may reference other harmonized versions stored in other places, for example /disk/agebulk3/medicare.work/wise-DUA16702/daltonm/medicode/benchmark/v6.00/raw_harmonized. This is because the same files are sometimes harmonized twice by different people. For consistency and to help NBER maintain and manage file access more easily, we should always use the central /disk/aging/medicare/data location.)
 
