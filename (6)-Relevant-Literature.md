@@ -18,7 +18,7 @@ Papers that look at the effectiveness of Long-Term Care Hospitals:
 
 Other examples:
 
-6. [Healthcare Spending and Utilization in Public and Private Medicare](http://web.stanford.edu/~leinav/pubs/AEJApp2019.pdf).
+6. [Healthcare Spending and Utilization in Public and Private Medicare](http://web.stanford.edu/~leinav/pubs/AEJApp2019.pdf). (HCCI)
 
 7. [Predictive modeling of U.S. healthcare spending in late life](https://science.sciencemag.org/content/360/6396/1462). (EOL)
 
