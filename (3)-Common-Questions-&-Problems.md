@@ -107,7 +107,7 @@ One common unit of analysis with the Medicare data is Hospital Referral Regions 
 
 Another common unit of analysis with the Medicare data is Commuting Zones, each of which is made up of aggregated, contiguous counties. Each Commuting Zone is created to represent a distinct labor market area. There are crosswalks that map counties to commuting zones (709 CZs, as of 2000) on the repository as well.
 
-## Do we still accurately observe spending after 100 days in the MedPAR data?
+## Do we still accurately observe spending and discharges after 100 days in the MedPAR data?
 
 MedPAR does not seem to have good spending measures after 100 days. The non-Medicare payment variable ([primary payer amount](https://www.resdac.org/cms-data/variables/medpar-beneficiary-primary-payer-amount)) includes only "amount of payment (rounded to whole dollars) made on behalf of the beneficiary by a primary payer other than Medicare, which has been applied to the covered Medicare charges for the stay." Given that Medicare does not cover anything after 100 days, one would expect that this variable would not be very meaningful either after 100 days.
 
