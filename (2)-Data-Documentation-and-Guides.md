@@ -112,9 +112,13 @@ The Medicare Part D Event Files include information on the prescription drug cla
 
 In addition, the Part D Denominator files include all individuals enrolled in Medicare (regardless of Part D coverage); compared to the centralized denominator files, they also include indicators for the type of Part D plan that the individual is enrolled in.
 
-## MDS data
+## Minimum Data Set (MDS
 
-**Connie is writing up something for this section.**
+The Minimum Data Set (MDS) is part of the federally mandated process for clinical assessment of all residents in Medicare and Medicaid certified nursing homes. This process provides a comprehensive assessment of each resident's functional capabilities and helps nursing home staff identify health problems.
+
+We have MDS 3.0 data spanning from 2010-2015 and MDS 2.0 data spanning from 1999-2010. In 2010, the structure of the dataset as well as some of the questions asked on the survey form changed. Thus, it is not trivial to combine certain measures across MDS 2.0 and MDS 3.0 data.  For most of our analyses, we collapse all relevant assessments of a patient together into a SNF “stay” or an “episode”. 
+
+The MDS data also provides crosswalks between the internal resident ID used in all the MDS data and Medicare beneficiary IDs. This makes it easy to link information on the Medicare patients in MDS to any Medicare file.    
 
 ## Oasis data
 
