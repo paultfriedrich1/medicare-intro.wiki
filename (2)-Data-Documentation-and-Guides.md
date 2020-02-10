@@ -36,7 +36,7 @@ In addition to these frequently used files, there are also others datasets that 
 
 The denominator files contain information about beneficiary demographics and addresses for the universe of Medicare beneficiaries. Demographic information includes each beneficiary's age, race, sex, HMO status, and Medicaid status. A beneficiary's address is his or her address on file for Social Security payments.
 
-Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#mbsf-vs-denominator-files).
+Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#what-is-the-difference-between-the-mbsf-and-denominator-files).
 
 [ResDAC Reference for MBSF File.](https://www.resdac.org/cms-data/files/mbsf-base)
 
@@ -52,7 +52,7 @@ Claims from Medicare Parts A and B are primarily found in three files:
 
 • Carrier files: claims submitted by non-institutional providers, such as physicians, ambulance providers and nurse practitioners. [ResDAC link](https://www.resdac.org/videos/using-carrier-file)
 
-There is a known, minor caveat to working with the 1998 and 1999 carrier files, described in more detail [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#different-versions-of-the-carrier-files).
+There is a known, minor caveat to working with the 1998 and 1999 carrier files, described in more detail [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#how-does-one-work-with-the-different-carrier-claims-files-from-1998-2000).
 
 ## MedPAR data
 
@@ -74,7 +74,7 @@ The following files are included in the MedPAR data:
 
 The primary difference between the MedPAR data and the IP/SNF data files is that MedPAR includes a single record for each hospital or SNF stay. For most of our analyses, this is easier to work with than the disaggregated charges.
 
-Because Medicare only pays for the first 100 days of a SNF stay, MedPAR spending and discharge measures are only reliable up to 100 days for each patient. See [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#do-we-still-accurately-observe-spending-after-100-days-in-the-medpar-data) for more information.
+Because Medicare only pays for the first 100 days of a SNF stay, MedPAR spending and discharge measures are only reliable up to 100 days for each patient. See [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#do-we-still-accurately-observe-spending-and-discharges-after-100-days-in-the-medpar-data) for more information.
 
 ## Chronic Conditions files
 
