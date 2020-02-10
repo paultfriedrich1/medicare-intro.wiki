@@ -1,6 +1,6 @@
 ## Examples of Finkelstein papers that use the Medicare data
 
-This section lists some useful examples of Finkelstein papers that use the Medicare data. Often the research team will use an shorthand name to reference the paper in calls and other internal correspondences; this has been indicated where relevant.
+This section lists some useful examples of Finkelstein papers that use the Medicare data. Often the research team will use an shorthand name to reference the paper in calls and other internal correspondences; this has been indicated in parentheses where relevant.
 
 Papers that use patients who move for identification:
 
