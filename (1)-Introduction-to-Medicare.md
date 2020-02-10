@@ -48,8 +48,8 @@ As of 2015, traditional Medicare pays most providers using a fee-for-service pay
 
 * Hospital outpatient departments are paid under the Outpatient Prospective payment System (OPPS).
 
-* Skilled nursing facilities (SNFs) are paid one of the 66 pre-determined daily rates.
+* Skilled nursing facilities (SNFs) are paid a pre-determined daily patient rate according to a formula that accounts for geographic differences in labor costs and case mix, as well as individual patient risk characteristics. More information about the reimbursement structure can be found in [this report](http://medpac.gov/docs/default-source/payment-basics/medpac_payment_basics_17_snf_finalb4a411adfa9c665e80adff00009edf9c.pdf?sfvrsn=0) by the Medicare Payment Advisory Commission.
 
 * Long-term care hospitals have been paid per discharge using the Long-Term Care Hospital Prospective Payment System (LTC-PPS) starting in October 1, 2002. Prior to that, they were paid their per day estimated costs, up to a facility-specific limit.
 
-The KFF provides more details in its _Primer on Medicare_ [here](http://kff.org/report-section/a-primer-on-medicare-how-does-medicare-pay-providers-in-traditional-medicare/)
+The KFF provides more details in its _Primer on Medicare_ [here](http://kff.org/report-section/a-primer-on-medicare-how-does-medicare-pay-providers-in-traditional-medicare/).
