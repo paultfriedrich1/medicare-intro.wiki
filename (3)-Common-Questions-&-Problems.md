@@ -1,6 +1,6 @@
-## MBSF vs. Denominator files
+## What is the difference between the MBSF and Denominator files?
 
-**MBSF Files**
+**MBS (Master Beneficiary Summary) Files**
 
 * Created at the end of the calendar year Address variables, age, and death dates (and cause of death recorded through 2007) recorded as of the end of the calendar year.
 
@@ -32,7 +32,7 @@ MBSF: 1999, 2007, 2009-2014
 Denominator: 1998-2008
 MBSF: 2009-2104 
 
-## Physician Codes
+## How can we link the pre- and post-2007 physician identifiers (UPINs and NPIs)?
 
 Claims have two types of identifier codes per doctor:
 
@@ -63,11 +63,11 @@ These two observations would be treated as the same doctor across all years.
 
 These three observations would be treated as three separate doctors across years.
 
-## Different versions of the carrier files
+## How does one work with the different carrier claims files from 1998-2000?
 
 In 1998-2000, there are two versions of the Carrier files from CMS, called Version H and Version I. For 1998 and 1999, both of these versions are required in order to construct a full 20% sample of claims. For other years, using the standard files (Version I) is sufficient.
 
-## Different versions of the Provider of Service files
+## What are the differences between the different Provider of Service files?
 
 There are two versions of the raw POS files – a master version for all years and smaller files separated out by year. The version of the POS data that is separated by year, contains an error in 2012, specifically that the 2012 data is merely a duplication of the 2011 data. For this reason, we should use the master file version of the raw POS data.
 
@@ -89,7 +89,7 @@ See this [page](https://www.resdac.org/articles/identifying-medicare-managed-car
 
 As a result of these differences, most of our analyses typically exclude individuals during years that they are enrolled in Medicare Advantage. However, there are several exceptions when we do not need to look directly at claims from Parts A and B (such as OPC, which uses Part D claims, and DIE, which uses mortality information from the denominator file). 
 
-## Medicare Coding
+## How are diagnoses and procedures recorded?
 
 * ICD-9-CM: short for International Classification of Diseases, Ninth Revision, Clinical Modification, are the standard codes used among physicians and practitioners to record diagnoses and medical procedures in the US. The list of ICD does are maintained and updated yearly by the CMS. These are alphanumeric codes and are highly specific. For example, in version 32 of ICD-9-CM, 4701 is the procedure code for “laparoscopic appendectomy”, 8301 is the diagnosis code for “Open dislocation of jaw”, V1501 is “Allergy to peanuts”, and E8832 “Accidental fall into storm drain or manhole”. A newer version of the ICD codes (ICD-10) replaced the ICD-9 codes in October 1, 2015. 
 
@@ -101,7 +101,7 @@ As a result of these differences, most of our analyses typically exclude individ
 
 In the claims data, procedure and diagnosis codes are ICD-9 or ICD-10 codes. When many codes are listed, the order of the codes indicates their importance; for example, ICD_DGNS_CD1 indicates the primary diagnosis. The icd9 program in Stata is often helpful when working with ICD-9 codes, and can convert between codes numbers and descriptions. Due to the large number of codes - over 14,000 diagnosis codes and 3,900 procedure codes - it is sometimes helpful to classify codes into discrete groups based on broader categories. One possibility is to use the [Clinical Classifications Software (CCS) categories](https://www.hcup-us.ahrq.gov/toolssoftware/ccs/ccs.jsp) to collapse these into a smaller number of groups. A crosswalk between CCS-ICD codes can be found in “/raw/ICD CCS Crosswalk.”
 
-## Geography Crosswalks
+## How do we map one level of geography to another?
 
 One common unit of analysis with the Medicare data is Hospital Referral Regions (HRRs). HRRs are defined by the [Dartmouth Atlas research group](https://atlasdata.dartmouth.edu/) using the following definition: "Hospital referral regions (HRRs) represent regional health care markets for tertiary medical care. Each HRR contains at least one hospital that performs major cardiovascular procedures and neurosurgery." There are 306 HRRs, and crosswalks from ZIP codes to HRRs (or HSAs, which are a finer grouping of healthcare markets) are available on the repository.
 
