@@ -8,11 +8,13 @@ The Medicare Advantage risk adjust model maps 15,000 ICD9 codes into 178 disease
 
 ## ED visits (inpatient and outpatient)
 
-We identify ED visits based on their revenue center codes. ResDAC identifies revenue center codes 0400-0459 and 0981 as indicating ER services. We define ED visits as the sum of outpatient ED visits and inpatient ED visits. We allow a maximum of one outpatient ED visit per patient-day and a maximum of one inpatient ED visit per patient-admission date. We identify an outpatient ED visit by an outpatient claim line with the relevant revenue code and identify an inpatient ED visit by a (non-SNF) inpatient claim line with the relevant revenue code.
+We identify ED visits based on their revenue center codes. [This](https://www.resdac.org/articles/how-identify-hospital-claims-emergency-room-visits-medicare-claims-data) ResDAC page identifies revenue center codes 0400-0459 and 0981 as indicating ER services. We define ED visits as the sum of outpatient ED visits and inpatient ED visits. We allow a maximum of one outpatient ED visit per patient-day and a maximum of one inpatient ED visit per patient-admission date. We identify an outpatient ED visit by an outpatient claim line with the relevant revenue code and identify an inpatient ED visit by a (non-SNF) inpatient claim line with the relevant revenue code.
+
+This definition is used in a 2019 Curto et al. paper titled _Healthcare Spending and Utilization in Public and Private Medicare_, and more details can be found in the paper's online appendix [here](https://economics.mit.edu/files/15251).
 
 ## Hospital Admission
 
-A hospital admission is a set of inpatient claims with the same admission and discharge date. We measure the days of a given admission as the difference between discharge date and admission date, plus 1.
+A hospital admission is a set of inpatient claims with the same admission and discharge date. We measure the days of a given admission as the difference between discharge date and admission date, plus 1. This definition is used in a 2019 Curto et al. paper titled _Healthcare Spending and Utilization in Public and Private Medicare_, and more details can be found in the paper's online appendix [here](https://economics.mit.edu/files/15251).
 
 ## Defining movers and true movers
 
@@ -24,4 +26,4 @@ When we study movers, it is important that these beneficiaries are, in fact, cha
 
 ## Physician visits (PCPs vs. Specialists)
 
-Physician visits are measured based on claims in the carrier file. We usually define physician visits as the sum of primary care visits and specialty care visits, and allow a maximum of one primary care visit per patient-day, and one specialist visit per patient-day. Our definition of primary care physicians and specialists follows the Dartmouth Atlas. Specifically, we crosswalk the primary care and specialist definitions in the Dartmouth Atlas to the list of specialty codes in the CMS data.
+Physician visits are measured based on claims in the carrier file. We usually define physician visits as the sum of primary care visits and specialty care visits, and allow a maximum of one primary care visit per patient-day, and one specialist visit per patient-day. Our definition of primary care physicians and specialists follows the Dartmouth Atlas. Specifically, we crosswalk the primary care and specialist definitions in the Dartmouth Atlas to the list of specialty codes in the CMS data. These definitions of physician visits follows a 2016 Finkelstein et al. paper titled [Sources of Geographic Variation in Health Care: Evidence from Patient Migration](https://economics.mit.edu/files/11526).
