@@ -34,6 +34,8 @@ In addition to these frequently used files, there are also others datasets that 
 
 ## Denominator files
 
+Years available: 1998-2016.
+
 The denominator files contain information about beneficiary demographics and addresses for the universe of Medicare beneficiaries. Demographic information includes each beneficiary's age, race, sex, HMO status, and Medicaid status. A beneficiary's address is his or her address on file for Social Security payments.
 
 Note that the CMS publishes two types of patient summary files, which are both called the “denominator” file by the NBER: the master beneficiary summary file (MBSF) and the denominator file. We have access to the MBSF file for some years and the denominator file for the other years. The files contain the same information, but have a few important differences, summarized [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#what-is-the-difference-between-the-mbsf-and-denominator-files).
@@ -43,6 +45,8 @@ Note that the CMS publishes two types of patient summary files, which are both c
 [ResDAC Reference for Denominator.](https://www.resdac.org/cms-data/files/denominator-rif/data-documentation)
 
 ## Claims files (inpatient, outpatient, and carrier)
+
+Years available: 1998-2016.
 
 Claims from Medicare Parts A and B are primarily found in three files:
 
@@ -55,6 +59,8 @@ Claims from Medicare Parts A and B are primarily found in three files:
 There is a known, minor caveat to working with the 1998 and 1999 carrier files, described in more detail [here](https://github.com/paultfriedrich1/medicare-intro/wiki/(3)-Common-Questions-&-Problems#how-does-one-work-with-the-different-carrier-claims-files-from-1998-2000).
 
 ## MedPAR data
+
+Years available: 1998-2016.
 
 [ResDAC link](https://www.resdac.org/cms-data/files/medpar)
 
@@ -78,6 +84,8 @@ Because Medicare only pays for the first 100 days of a SNF stay, MedPAR spending
 
 ## Chronic Conditions files
 
+Years available: 1999-2016.
+
 The Chronic Conditions files report for each beneficiary information about twenty-seven different chronic conditions. (Examples of these chronic conditions include Alzheimer's Disease, Depression, Lung Cancer, and Glaucoma.) For each year, the data contain three flags for each chronic condition:
 
 * First occurrence date
@@ -94,9 +102,11 @@ Because chronic condition flags are assigned by an algorithm that uses each bene
 
 ## Medicare Part D data
 
-[ResDAC link](https://www.resdac.org/cms-data/files/pde) 
+[ResDAC link](https://www.resdac.org/cms-data/files/pde)
 
-The Medicare Part D Event Files include information on the prescription drug claims for Part D beneficiaries for years 2006-2015. We currently have Part D event files for the 20% sample. Each line includes the following information (in addition to more detailed information from the Medicare link):
+Years available: 2006-2016.
+
+The Medicare Part D Event Files include information on the prescription drug claims for Part D beneficiaries for years 2006-2016. We currently have Part D event files for the 20% sample. Each line includes the following information (in addition to more detailed information from the Medicare link):
 
 * Beneficiary ID
 
@@ -116,14 +126,18 @@ The Medicare Part D Event Files include information on the prescription drug cla
 
 In addition, the Part D Denominator files include all individuals enrolled in Medicare (regardless of Part D coverage); compared to the centralized denominator files, they also include indicators for the type of Part D plan that the individual is enrolled in.
 
-## Minimum Data Set (MDS
+## Minimum Data Set (MDS)
+
+Years available: 1999-2015.
 
 The Minimum Data Set (MDS) is part of the federally mandated process for clinical assessment of all residents in Medicare and Medicaid certified nursing homes. This process provides a comprehensive assessment of each resident's functional capabilities and helps nursing home staff identify health problems.
 
-We have MDS 3.0 data spanning from 2010-2015 and MDS 2.0 data spanning from 1999-2010. In 2010, the structure of the dataset as well as some of the questions asked on the survey form changed. Thus, it is not trivial to combine certain measures across MDS 2.0 and MDS 3.0 data.  For most of our analyses, we collapse all relevant assessments of a patient together into a SNF “stay” or an “episode”. 
+We have MDS 3.0 data spanning from 2010-2015 and MDS 2.0 data spanning from 1999-2010. In 2010, the structure of the dataset as well as some of the questions asked on the survey form changed. Thus, it is not trivial to combine certain measures across MDS 2.0 and MDS 3.0 data.  For most of our analyses, we collapse all relevant assessments of a patient together into a SNF “stay” or an “episode”.
 
 The MDS data also provides crosswalks between the internal resident ID used in all the MDS data and Medicare beneficiary IDs. This makes it easy to link information on the Medicare patients in MDS to any Medicare file.    
 
 ## Oasis data
+
+Years available: 2006-2015.
 
 **Yunan is writing up something for this section.**
